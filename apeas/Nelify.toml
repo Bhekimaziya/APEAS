@@ -1,0 +1,7 @@
+[[redirects]]
+2
+from = "/*"
+3
+to = "/index.htm1"
+4
+status = 200
